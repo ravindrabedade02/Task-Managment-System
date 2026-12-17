@@ -1,12 +1,12 @@
 import {Routes,Route,Navigate} from 'react-router-dom';
 import Layout from './components/Layout';
 import Dashboard from './pages/Dashboard';
-import Employees from './pages/Employees';
-import EmployeeForm from './pages/EmployeeForm';
 import EmployeeDetails from './pages/EmployeeDetails';
-import Tasks from './pages/Tasks';
-import TaskForm from './pages/TaskForm';
+import EmployeeForm from './pages/EmployeeForm';
+import Employees from './pages/Employees';
 import TaskDetails from './pages/TaskDetails';
+import TaskForm from './pages/TaskForm';
+import Tasks from './pages/Tasks';
 export default function App() {
     return <Routes>
         <Route element={<Layout />}>
